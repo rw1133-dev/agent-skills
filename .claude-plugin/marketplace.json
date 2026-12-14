@@ -1,4 +1,4 @@
-{
+﻿{
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "addy-agent-skills",
   "description": "Production-grade engineering skills for AI coding agents — covering the full software development lifecycle from spec to ship.",
@@ -12,7 +12,7 @@
       "version": "0.6.19",
       "source": {
         "source": "github",
-        "repo": "addyosmani/agent-skills"
+        "repo": "rw1133-dev/agent-skills"
       },
       "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship.",
       "homepage": "https://github.com/addyosmani/agent-skills",
@@ -21,3 +21,4 @@
     }
   ]
 }
+
